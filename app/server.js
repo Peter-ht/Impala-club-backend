@@ -29,4 +29,4 @@ app.post("/api/members", (req, res) => {
   res.json({ id: info.lastInsertRowid, name });
 });
 
-app.listen(4000, () => console.log("Backend on http://localhost:4000"));   
+app.listen(8000, () => console.log("Backend on http://localhost:8000"));   
